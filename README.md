@@ -28,7 +28,7 @@ Principal Investigator of a MEXT Nuclear Energy System R&D grant for young resea
 
 *First or corresponding author.*
 
-- [CHF-PT: A physics-anchored pre-trained Transformer foundation model for transferable critical heat flux prediction across fluids and geometries](https://doi.org/10.1016/j.energy.2026.143542). *Energy* (2026, in press). [Code](https://github.com/zhouzhouwen/CHF-PT)
+- [CHF-PT: A physics-anchored pre-trained Transformer foundation model for transferable critical heat flux prediction across fluids and geometries](https://doi.org/10.1016/j.energy.2026.143542). *Energy* (2027). [Code](https://github.com/zhouzhouwen/CHF-PT)
 - [Recalibratable and uncertainty-aware acoustic monitoring of boiling heat flux with a spectrum-conditioned monotone network](https://doi.org/10.1016/j.energy.2026.143343). *Energy* (2026).
 - [Re-examining the input-parameters and AI strategies for critical heat flux prediction](https://doi.org/10.1016/j.energy.2025.134606). *Energy* (2025).
 - [Ventilation-driven removal of laser-cleaning-generated submicron aerosols in confined built environments](https://doi.org/10.1016/j.buildenv.2026.115132). *Building and Environment* (2026).
